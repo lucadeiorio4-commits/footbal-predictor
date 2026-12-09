@@ -1,7 +1,7 @@
 {
   "fonte": "OpenFootball + Fixture Download",
   "campionato": "Competizioni europee e Serie A",
-  "ultimoAggiornamento": "2026-12-09T03:47:07.900329+00:00",
+  "ultimoAggiornamento": "2026-12-09T20:51:03.154746+00:00",
   "numeroPartite": 776,
   "partite": [
     {
@@ -4711,8 +4711,8 @@
       "ora": "17:45",
       "casa": "Villarreal",
       "ospite": "Sabah",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 4,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Champions League",
@@ -4721,8 +4721,8 @@
       "ora": "17:45",
       "casa": "Viking",
       "ospite": "Feyenoord",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 3,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Champions League",
@@ -4731,8 +4731,8 @@
       "ora": "20:00",
       "casa": "Bayern München",
       "ospite": "Slavia Praha",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 3,
+      "risultatoOspite": 5
     },
     {
       "campionato": "Champions League",
@@ -4741,8 +4741,8 @@
       "ora": "20:00",
       "casa": "Barcelona",
       "ospite": "Man City",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4751,8 +4751,8 @@
       "ora": "20:00",
       "casa": "Roma",
       "ospite": "Sporting CP",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Champions League",
@@ -4761,8 +4761,8 @@
       "ora": "20:00",
       "casa": "Aston Villa",
       "ospite": "Paris",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4771,8 +4771,8 @@
       "ora": "20:00",
       "casa": "Man Utd",
       "ospite": "Leipzig",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4781,8 +4781,8 @@
       "ora": "20:00",
       "casa": "Napoli",
       "ospite": "Club Brugge",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4791,8 +4791,8 @@
       "ora": "20:00",
       "casa": "AEK Athens",
       "ospite": "Galatasaray",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 3,
+      "risultatoOspite": 3
     },
     {
       "campionato": "Champions League",
