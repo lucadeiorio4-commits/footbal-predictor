@@ -1,7 +1,7 @@
 {
   "fonte": "OpenFootball + Fixture Download",
   "campionato": "Competizioni europee e Serie A",
-  "ultimoAggiornamento": "2026-12-09T20:51:03.154746+00:00",
+  "ultimoAggiornamento": "2026-12-10T14:25:12.441209+00:00",
   "numeroPartite": 776,
   "partite": [
     {
@@ -4801,8 +4801,8 @@
       "ora": "17:45",
       "casa": "Real Betis",
       "ospite": "Como",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Champions League",
@@ -4811,8 +4811,8 @@
       "ora": "17:45",
       "casa": "S. Bratislava",
       "ospite": "Shakhtar",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 3
     },
     {
       "campionato": "Champions League",
@@ -4821,8 +4821,8 @@
       "ora": "20:00",
       "casa": "Liverpool",
       "ospite": "Porto",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Champions League",
@@ -4831,8 +4831,8 @@
       "ora": "20:00",
       "casa": "Arsenal",
       "ospite": "Real Madrid",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 4
     },
     {
       "campionato": "Champions League",
@@ -4841,8 +4841,8 @@
       "ora": "20:00",
       "casa": "B. Dortmund",
       "ospite": "Inter",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4851,8 +4851,8 @@
       "ora": "20:00",
       "casa": "PSV",
       "ospite": "Atleti",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4861,8 +4861,8 @@
       "ora": "20:00",
       "casa": "Stuttgart",
       "ospite": "Lille",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Champions League",
@@ -4871,8 +4871,8 @@
       "ora": "20:00",
       "casa": "LASK",
       "ospite": "Fenerbahçe",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Champions League",
@@ -4881,8 +4881,8 @@
       "ora": "20:00",
       "casa": "Lens",
       "ospite": "Bodø/Glimt",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 4,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Champions League",
