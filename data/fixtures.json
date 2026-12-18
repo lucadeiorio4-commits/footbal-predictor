@@ -1,7 +1,7 @@
 {
   "fonte": "OpenFootball + Fixture Download",
   "campionato": "Competizioni europee e Serie A",
-  "ultimoAggiornamento": "2026-12-18T12:38:44.738397+00:00",
+  "ultimoAggiornamento": "2026-12-18T21:55:54.525041+00:00",
   "numeroPartite": 776,
   "partite": [
     {
@@ -7591,8 +7591,8 @@
       "ora": "20:00",
       "casa": "Atalanta",
       "ospite": "Mjällby",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 4,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7601,8 +7601,8 @@
       "ora": "20:00",
       "casa": "Braga",
       "ospite": "Egnatia",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 4,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Conference League",
@@ -7611,8 +7611,8 @@
       "ora": "20:00",
       "casa": "Ajax",
       "ospite": "Getafe",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Conference League",
@@ -7621,8 +7621,8 @@
       "ora": "20:00",
       "casa": "Monaco",
       "ospite": "L. Red Imps",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 6,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7631,8 +7631,8 @@
       "ora": "20:00",
       "casa": "Midtjylland",
       "ospite": "Hajduk Split",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7641,8 +7641,8 @@
       "ora": "20:00",
       "casa": "Crvena Zvezda",
       "ospite": "Trabzonspor",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Conference League",
@@ -7651,8 +7651,8 @@
       "ora": "20:00",
       "casa": "Gent",
       "ospite": "Brann",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7661,8 +7661,8 @@
       "ora": "20:00",
       "casa": "Panathinaikos",
       "ospite": "Brighton",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Conference League",
@@ -7671,8 +7671,8 @@
       "ora": "20:00",
       "casa": "Pafos",
       "ospite": "Hearts",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 2
     },
     {
       "campionato": "Conference League",
@@ -7681,8 +7681,8 @@
       "ora": "20:00",
       "casa": "Lugano",
       "ospite": "Sint-Truidense",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 2,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7691,8 +7691,8 @@
       "ora": "20:00",
       "casa": "Twente",
       "ospite": "Kairat Almaty",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7701,8 +7701,8 @@
       "ora": "20:00",
       "casa": "Borac",
       "ospite": "Riga",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 6
     },
     {
       "campionato": "Conference League",
@@ -7711,8 +7711,8 @@
       "ora": "20:00",
       "casa": "U. Craiova",
       "ospite": "Copenhagen",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 3
     },
     {
       "campionato": "Conference League",
@@ -7721,8 +7721,8 @@
       "ora": "20:00",
       "casa": "Jablonec",
       "ospite": "Iberia Tbilisi",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 1,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7731,8 +7731,8 @@
       "ora": "20:00",
       "casa": "Nordsjælland",
       "ospite": "KuPS Kuopio",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 5,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Conference League",
@@ -7741,8 +7741,8 @@
       "ora": "20:00",
       "casa": "Inter Escaldes",
       "ospite": "Aarhus",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 0
     },
     {
       "campionato": "Conference League",
@@ -7751,8 +7751,8 @@
       "ora": "20:00",
       "casa": "CSKA Sofia",
       "ospite": "Thun",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 4,
+      "risultatoOspite": 1
     },
     {
       "campionato": "Conference League",
@@ -7761,8 +7761,8 @@
       "ora": "20:00",
       "casa": "Kauno Žalgiris",
       "ospite": "Freiburg",
-      "risultatoCasa": null,
-      "risultatoOspite": null
+      "risultatoCasa": 0,
+      "risultatoOspite": 3
     }
   ]
 }
